@@ -1,0 +1,8 @@
+{
+  "name": "costing-form",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Product costing + production stages data-collection form",
+  "engines": { "node": ">=18" },
+  "dependencies": { "@supabase/supabase-js": "^2.45.0" }
+}
